@@ -49,5 +49,5 @@ export default async function handler(req, res) {
   const artists = song.item.artists.map((a) => a.name).join(", ");
   const url = song.item.external_urls.spotify;
 
-  return res.status(200).send(`${title} - ${artists}`);
+  return res.status(200).send(`${title} di ${artists}`);
 }
